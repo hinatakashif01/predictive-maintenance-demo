@@ -1,0 +1,10 @@
+{
+  "shaft_rpm":1780.0,
+  "shaft_hz":29.6666666667,
+  "bpfo_hz":106.1153846154,
+  "fs_hz":20000.0,
+  "n_balls":9.0,
+  "ball_dia_mm":8.0,
+  "pitch_dia_mm":39.0,
+  "resonance_hz":3200.0
+}
